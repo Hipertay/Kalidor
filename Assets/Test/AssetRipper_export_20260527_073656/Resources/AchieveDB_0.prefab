@@ -1,0 +1,1611 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1990726058293833
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4636116181812943}
+  - component: {fileID: 114901129746543118}
+  m_Layer: 0
+  m_Name: AchieveDB
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4636116181812943
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1990726058293833}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114901129746543118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1990726058293833}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b9f2826669bbb8eb451e92c11745484, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  achieves:
+  - name: AchieveName2
+    ID: 1
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc2
+    steamID:
+    conditions:
+    - achieveType: 0
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 10
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 25
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1140
+        ID: 53
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName6
+    ID: 2
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc6
+    steamID:
+    conditions:
+    - achieveType: 0
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 20
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 14
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1140
+        ID: 44
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName7
+    ID: 3
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc7
+    steamID:
+    conditions:
+    - achieveType: 0
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 30
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 12
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1140
+        ID: 168
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName8
+    ID: 4
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc8
+    steamID:
+    conditions:
+    - achieveType: 0
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 40
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 74
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName9
+    ID: 5
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc9
+    steamID:
+    conditions:
+    - achieveType: 0
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 50
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 17
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1140
+        ID: 47
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName25
+    ID: 21
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc25
+    steamID:
+    conditions:
+    - achieveType: 2
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 2
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 21
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1140
+        ID: 83
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName26
+    ID: 22
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc26
+    steamID:
+    conditions:
+    - achieveType: 2
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 4
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 28
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1140
+        ID: 27
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName27
+    ID: 23
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc27
+    steamID:
+    conditions:
+    - achieveType: 2
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 6
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 89
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1140
+        ID: 106
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName28
+    ID: 24
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc28
+    steamID:
+    conditions:
+    - achieveType: 2
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 8
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 55
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1140
+        ID: 103
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName29
+    ID: 25
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc29
+    steamID:
+    conditions:
+    - achieveType: 2
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 10
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 42
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1140
+        ID: 144
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName45
+    ID: 41
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc45
+    steamID:
+    conditions:
+    - achieveType: 4
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 139
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName46
+    ID: 42
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc46
+    steamID:
+    conditions:
+    - achieveType: 4
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 2
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 129
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName47
+    ID: 43
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc47
+    steamID:
+    conditions:
+    - achieveType: 4
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 3
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 98
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName48
+    ID: 44
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc48
+    steamID:
+    conditions:
+    - achieveType: 4
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 4
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 140
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName49
+    ID: 45
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc49
+    steamID:
+    conditions:
+    - achieveType: 4
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 5
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 105
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName55
+    ID: 51
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc55
+    steamID:
+    conditions:
+    - achieveType: 5
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 159
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1140
+        ID: 158
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName56
+    ID: 52
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc56
+    steamID:
+    conditions:
+    - achieveType: 5
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 2
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 126
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName57
+    ID: 53
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc57
+    steamID:
+    conditions:
+    - achieveType: 5
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 3
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 108
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1140
+        ID: 109
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName58
+    ID: 54
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: AchieveDesc58
+    steamID:
+    conditions:
+    - achieveType: 5
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 4
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list:
+      - affectType: 1
+        dataType: 1140
+        ID: 165
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+  - name: AchieveName74
+    ID: 56
+    icon: {fileID: 21300000, guid: 6d91367c6ba24374fb797066473df228, type: 2}
+    lockIcon: {fileID: 21300000, guid: c3f4f7928fc80c3478b702ffcd194029, type: 2}
+    desc: AchieveDesc74
+    steamID: FireDragon
+    conditions:
+    - achieveType: 6
+      valueOperation: 3
+      unitID: 72
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName75
+    ID: 57
+    icon: {fileID: 21300000, guid: 165f622206068da43a713441bb9d3148, type: 2}
+    lockIcon: {fileID: 21300000, guid: 71ac8df98d2f85e4c9d64ff21dc74ba4, type: 2}
+    desc: AchieveDesc75
+    steamID: BloodyEye
+    conditions:
+    - achieveType: 6
+      valueOperation: 3
+      unitID: 21
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName76
+    ID: 58
+    icon: {fileID: 21300000, guid: 0283b465f0b1945408e4fa46f9a19ca1, type: 2}
+    lockIcon: {fileID: 21300000, guid: 121c5dfa2b644384795c45800ab26410, type: 2}
+    desc: AchieveDesc76
+    steamID: FallingSingle
+    conditions:
+    - achieveType: 6
+      valueOperation: 3
+      unitID: 57
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    - achieveType: 30
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName77
+    ID: 59
+    icon: {fileID: 21300000, guid: 8fc5fae496f3c004e922f6908839a548, type: 2}
+    lockIcon: {fileID: 21300000, guid: fb99f9c9dc11ef24f8974f5f26002797, type: 2}
+    desc: AchieveDesc77
+    steamID: Demon'sSkull
+    conditions:
+    - achieveType: 6
+      valueOperation: 3
+      unitID: 68
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    - achieveType: 30
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName78
+    ID: 60
+    icon: {fileID: 21300000, guid: 64e47b546f6ed3245aa83f0269d97dad, type: 2}
+    lockIcon: {fileID: 21300000, guid: 46051e9389c89704eab8fd57b88e05e9, type: 2}
+    desc: AchieveDesc78
+    steamID: Golem
+    conditions:
+    - achieveType: 6
+      valueOperation: 3
+      unitID: 73
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName79
+    ID: 61
+    icon: {fileID: 21300000, guid: 42ee79806aab67c4abe99a7645f20724, type: 2}
+    lockIcon: {fileID: 21300000, guid: 70bc239744ca21344928b39a09e338ab, type: 2}
+    desc: AchieveDesc79
+    steamID: GreedyMouth
+    conditions:
+    - achieveType: 6
+      valueOperation: 3
+      unitID: 37
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    - achieveType: 30
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName80
+    ID: 62
+    icon: {fileID: 21300000, guid: b3a28ad07e64e45469ee3d3f7f2a5380, type: 2}
+    lockIcon: {fileID: 21300000, guid: 57cecc0e8a3b05d4bad2de883b610676, type: 2}
+    desc: AchieveDesc80
+    steamID: Hydra
+    conditions:
+    - achieveType: 6
+      valueOperation: 3
+      unitID: 24
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName81
+    ID: 63
+    icon: {fileID: 21300000, guid: f9580a26f29faa642ba46e471759f62b, type: 2}
+    lockIcon: {fileID: 21300000, guid: 54774385042064742acfc3c3e9dd5ac7, type: 2}
+    desc: AchieveDesc81
+    steamID: HeadlessHorseman
+    conditions:
+    - achieveType: 6
+      valueOperation: 3
+      unitID: 63
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    - achieveType: 30
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName82
+    ID: 64
+    icon: {fileID: 21300000, guid: 7542dd0e9d57b114d8767f2f6da302f0, type: 2}
+    lockIcon: {fileID: 21300000, guid: c1bbaea91a1d76943bafd9b45ad707a2, type: 2}
+    desc: AchieveDesc82
+    steamID: GhostBride
+    conditions:
+    - achieveType: 6
+      valueOperation: 3
+      unitID: 61
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName83
+    ID: 65
+    icon: {fileID: 21300000, guid: 4b3669d7e7abd5a4b92789e89a4fc99b, type: 2}
+    lockIcon: {fileID: 21300000, guid: 842ebeec6084835478490bc847a05f35, type: 2}
+    desc: AchieveDesc83
+    steamID: Escape
+    conditions:
+    - achieveType: 4
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 3
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName84
+    ID: 66
+    icon: {fileID: 21300000, guid: 7dac3e1e829339f48b88944d6234d2c3, type: 2}
+    lockIcon: {fileID: 21300000, guid: cfa223352c16770428d03afb454ee81c, type: 2}
+    desc: AchieveDesc84
+    steamID: KilltheDeath
+    conditions:
+    - achieveType: 5
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName85
+    ID: 67
+    icon: {fileID: 21300000, guid: 5aa150cc1ac7b76478bd9f13d2d8afae, type: 2}
+    lockIcon: {fileID: 21300000, guid: 10fa26d6ae58e5b4b8c8e9b91c4fb084, type: 2}
+    desc: AchieveDesc85
+    steamID: Hurryup
+    conditions:
+    - achieveType: 8
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 1800
+      updateValueType: 0
+      clearValueType: 3
+    - achieveType: 3
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 3
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName86
+    ID: 68
+    icon: {fileID: 21300000, guid: 9b078a6ff2329904da5c6294ed64bce7, type: 2}
+    lockIcon: {fileID: 21300000, guid: 42244c319d149f84096cd2d0d0b9ea4e, type: 2}
+    desc: AchieveDesc86
+    steamID: Backoff
+    conditions:
+    - achieveType: 9
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 3
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName87
+    ID: 69
+    icon: {fileID: 21300000, guid: 9fa29e312ee404f4b86c575625747d22, type: 2}
+    lockIcon: {fileID: 21300000, guid: 736dac40dd6f9524f9ecb0822b4aee7f, type: 2}
+    desc: AchieveDesc87
+    steamID: Collector
+    conditions:
+    - achieveType: 10
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 229
+      updateValueType: 2
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName89
+    ID: 71
+    icon: {fileID: 21300000, guid: 3a1518c9afffdde4a800ecab63ba0ea2, type: 2}
+    lockIcon: {fileID: 21300000, guid: 89e58c2466c61c94583e242e27906297, type: 2}
+    desc: AchieveDesc89
+    steamID: Creation
+    conditions:
+    - achieveType: 12
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 100
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName90
+    ID: 72
+    icon: {fileID: 21300000, guid: 44f9fdb75a9708d40a445208bb67d854, type: 2}
+    lockIcon: {fileID: 21300000, guid: 62205b466a81a3246be0679b9a7c24f2, type: 2}
+    desc: AchieveDesc90
+    steamID: Curse
+    conditions:
+    - achieveType: 13
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 100
+      updateValueType: 1
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName91
+    ID: 73
+    icon: {fileID: 21300000, guid: 7b6ac019b60317541b001db16a81e703, type: 2}
+    lockIcon: {fileID: 21300000, guid: afe99bcbee7ad164182d6044cc9313cb, type: 2}
+    desc: AchieveDesc91
+    steamID: Burningout
+    conditions:
+    - achieveType: 14
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 100
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName92
+    ID: 74
+    icon: {fileID: 21300000, guid: ac0d12f8fbd0ae048998ccbb3ed8f1c6, type: 2}
+    lockIcon: {fileID: 21300000, guid: af38da2b60225b34c9b99875924f54ea, type: 2}
+    desc: AchieveDesc92
+    steamID: AbsoluteSpender
+    conditions:
+    - achieveType: 15
+      valueOperation: 0
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 1
+      clearValueType: 2
+    - achieveType: 30
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName93
+    ID: 75
+    icon: {fileID: 21300000, guid: 843fede958c0a724195a2b2a7f5c4db2, type: 2}
+    lockIcon: {fileID: 21300000, guid: d72370f14e892004287cf55c18acdc9e, type: 2}
+    desc: AchieveDesc93
+    steamID: Gravedigger
+    conditions:
+    - achieveType: 16
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 100
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName94
+    ID: 76
+    icon: {fileID: 21300000, guid: 81860b38c3689aa41a563d12ba0147e3, type: 2}
+    lockIcon: {fileID: 21300000, guid: 5a5527c4bd7c437408c9e733c3574aa1, type: 2}
+    desc: AchieveDesc94
+    steamID: Rash
+    conditions:
+    - achieveType: 17
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 0
+      updateValueType: 1
+      clearValueType: 2
+    - achieveType: 30
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName95
+    ID: 77
+    icon: {fileID: 21300000, guid: fc25aedf678a5734b959b414892ef493, type: 2}
+    lockIcon: {fileID: 21300000, guid: b9201d11effcc8c438d19adc99e360e4, type: 2}
+    desc: AchieveDesc95
+    steamID: Chick
+    conditions:
+    - achieveType: 17
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 100
+      updateValueType: 1
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName96
+    ID: 78
+    icon: {fileID: 21300000, guid: e31aa4042ffc5f6418c034e9016808e0, type: 2}
+    lockIcon: {fileID: 21300000, guid: 65088ba90d545544a9787ce7b13f8818, type: 2}
+    desc: AchieveDesc96
+    steamID: FTK
+    conditions:
+    - achieveType: 18
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    - achieveType: 30
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName97
+    ID: 79
+    icon: {fileID: 21300000, guid: 04bfe42efd1c6434bb1a783e4c1445ef, type: 2}
+    lockIcon: {fileID: 21300000, guid: 95e15fabc769df64298fa849f249a907, type: 2}
+    desc: AchieveDesc97
+    steamID: EliteFTK
+    conditions:
+    - achieveType: 19
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    - achieveType: 31
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName98
+    ID: 80
+    icon: {fileID: 21300000, guid: 8c534c9128502ee409afd86a3a473999, type: 2}
+    lockIcon: {fileID: 21300000, guid: aa1b3b4529126a047ae2804fb37ee067, type: 2}
+    desc: AchieveDesc98
+    steamID: BOSSFTK
+    conditions:
+    - achieveType: 20
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    - achieveType: 32
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName99
+    ID: 81
+    icon: {fileID: 21300000, guid: 2c6565a3670a9a24fbdbeb3e2ada546f, type: 2}
+    lockIcon: {fileID: 21300000, guid: 6b8cd574a077fab4c9f642634b8f25b1, type: 2}
+    desc: AchieveDesc99
+    steamID: Dressup
+    conditions:
+    - achieveType: 21
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 10
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName100
+    ID: 82
+    icon: {fileID: 21300000, guid: 8cb01915e7814b54892cf44dc14db21c, type: 2}
+    lockIcon: {fileID: 21300000, guid: 44723d28c59459447a26ee4fd398a739, type: 2}
+    desc: AchieveDesc100
+    steamID: Packlight
+    conditions:
+    - achieveType: 21
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 0
+      updateValueType: 0
+      clearValueType: 3
+    - achieveType: 3
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 3
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName101
+    ID: 83
+    icon: {fileID: 21300000, guid: d57e9bcf2b1e1414ab491fe95bfe35a2, type: 2}
+    lockIcon: {fileID: 21300000, guid: c664ff9a74545474fbaa3f0665d9555d, type: 2}
+    desc: AchieveDesc101
+    steamID: Curiosity
+    conditions:
+    - achieveType: 22
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 100
+      updateValueType: 0
+      clearValueType: 3
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName102
+    ID: 84
+    icon: {fileID: 21300000, guid: e55c3c351b4d56e42b8d0d0fdd563e7b, type: 2}
+    lockIcon: {fileID: 21300000, guid: 119e29aaafe3d464c85836e71a752f42, type: 2}
+    desc: AchieveDesc102
+    steamID: Valor
+    conditions:
+    - achieveType: 23
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 100
+      updateValueType: 0
+      clearValueType: 3
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName103
+    ID: 85
+    icon: {fileID: 21300000, guid: 0215fba97eefb634c9ac5eb4850d0be5, type: 2}
+    lockIcon: {fileID: 21300000, guid: 48a2d316bd9927b46aea7eee3a0adfac, type: 2}
+    desc: AchieveDesc103
+    steamID: CombosExpert
+    conditions:
+    - achieveType: 28
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 20
+      updateValueType: 0
+      clearValueType: 1
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName104
+    ID: 86
+    icon: {fileID: 21300000, guid: b7ea642f2191a4740a76c93a85fff414, type: 2}
+    lockIcon: {fileID: 21300000, guid: 149d1ebf33fa81143afb24d6c07787e8, type: 2}
+    desc: AchieveDesc104
+    steamID: Soulles
+    conditions:
+    - achieveType: 24
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 0
+      updateValueType: 1
+      clearValueType: 2
+    - achieveType: 30
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName106
+    ID: 88
+    icon: {fileID: 21300000, guid: 7cb43de701ac9604ebf050f2a8d5b559, type: 2}
+    lockIcon: {fileID: 21300000, guid: 39d32a31e824ac84d91ed6522e2e92f7, type: 2}
+    desc: AchieveDesc106
+    steamID: Miser
+    conditions:
+    - achieveType: 26
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1000
+      updateValueType: 1
+      clearValueType: 3
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName108
+    ID: 90
+    icon: {fileID: 21300000, guid: 6712847d52196e24f9df77dc21b7526b, type: 2}
+    lockIcon: {fileID: 21300000, guid: 376af40a8dbc6014fb6588233a17d435, type: 2}
+    desc: AchieveDesc108
+    steamID: Practicemakesperfect
+    conditions:
+    - achieveType: 28
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 9999
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName111
+    ID: 91
+    icon: {fileID: 21300000, guid: 5de0a030c0378af428896c2a000d80fe, type: 2}
+    lockIcon: {fileID: 21300000, guid: aefb71f24c110254f95ec58b43320699, type: 2}
+    desc: AchieveDesc111
+    steamID: KillDeathwithBlackblood
+    conditions:
+    - achieveType: 34
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 76
+      updateValueType: 2
+      clearValueType: 3
+    - achieveType: 35
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 8
+      updateValueType: 2
+      clearValueType: 3
+    - achieveType: 5
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 3
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName112
+    ID: 92
+    icon: {fileID: 21300000, guid: 987a0b8cca69d65439ee13679a39035d, type: 2}
+    lockIcon: {fileID: 21300000, guid: d8e759fbf6d428e4e9557a69246595af, type: 2}
+    desc: AchieveDesc112
+    steamID: KillDeathwithBloodwitch
+    conditions:
+    - achieveType: 34
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 87
+      updateValueType: 2
+      clearValueType: 3
+    - achieveType: 35
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 8
+      updateValueType: 2
+      clearValueType: 3
+    - achieveType: 5
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 3
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName113
+    ID: 93
+    icon: {fileID: 21300000, guid: 88d2230cd0cac4d4599959c3b4d5d909, type: 2}
+    lockIcon: {fileID: 21300000, guid: f50e0f8858659d24fa043ea0d7d83ffb, type: 2}
+    desc: AchieveDesc113
+    steamID: Rampage
+    conditions:
+    - achieveType: 33
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 2
+      clearValueType: 3
+    - achieveType: 5
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 3
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  - name: AchieveName114
+    ID: 94
+    icon: {fileID: 21300000, guid: 56fd21df53f8697488b57b45c176aab3, type: 2}
+    lockIcon: {fileID: 21300000, guid: 5c02464193e3a9b499ddb387d37ca25f, type: 2}
+    desc: AchieveDesc114
+    steamID: DestinyDefeated
+    conditions:
+    - achieveType: 33
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 2
+      clearValueType: 3
+    - achieveType: 35
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 8
+      updateValueType: 2
+      clearValueType: 3
+    - achieveType: 5
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 3
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 1
+    unLock: 0
+  unlockItemIDs: 01000000020000000300000004000000a2000000a3000000a4000000ae000000af00000005000000060000000700000008000000090000000a0000000b0000000d0000001000000013000000140000001600000017000000180000001a0000001d0000001e0000001f0000002000000021000000220000002300000024000000970000009800000099000000a60000002600000027000000290000002b0000002e000000310000003200000033000000340000003600000038000000390000003a0000003b0000003c0000003e0000009a000000a70000003f000000410000004200000043000000460000004700000048000000540000004b0000000f0000002d0000004c0000004d0000004e0000004f000000520000005500000056000000580000005b0000005c0000005d0000005e0000005f000000630000006400000065000000680000006b0000009b0000009c000000a9000000ab000000ac0000006e0000006f000000720000007300000075000000760000007700000078000000790000007a0000007f000000800000008200000083000000860000008700000088000000890000008e0000008f000000920000009400000095000000960000001200000028000000300000004000000044000000450000007000000071000000740000007b0000007c0000007d000000b4000000bb000000bc000000be000000c1000000c4000000bd000000bf000000c2000000c5000000c8000000b0000000b1000000b2000000b3000000b5000000b6000000b7000000c0000000c3000000c6000000c7000000ca000000cb000000cc00000051000000cd000000ce000000d0000000cf000000c900000057000000490000005a0000005000000085000000aa0000008a00000093000000910000003d000000600000006100000084000000250000009d00000066000000d1000000d2000000d3000000d4000000d5000000d6000000d7000000d8000000dd000000db000000de000000b8000000b9000000ba000000d9000000da000000e9000000e8000000e2000000e3000000e6000000e5000000df000000e7000000e0000000e1000000e4000000ea000000
+  maxDeathLevel: 8
+  maxHardLevel: 8
+  version: 1.09
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1990726058293833}
+  m_IsPrefabParent: 1

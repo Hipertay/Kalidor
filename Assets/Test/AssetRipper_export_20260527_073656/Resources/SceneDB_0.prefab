@@ -1,0 +1,6304 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1423838299879304
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4253865209930935}
+  - component: {fileID: 114425209392437859}
+  m_Layer: 0
+  m_Name: SceneDB
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4253865209930935
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1423838299879304}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114425209392437859
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1423838299879304}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c3585342218b883df60a98c5a684579, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  currentSceneID: 1
+  scenes:
+  - name: SceneName1
+    sceneName: BloodPool
+    ID: 1
+    levels:
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 3
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 5
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 20
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 20
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 10
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 96
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 14
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 3
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 5
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 20
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 20
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 10
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 96
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 14
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 3
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 3
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 56
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 58
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 23
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 4
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 2
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 2
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 3
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 3
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 56
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 58
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 23
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 4
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 2
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 2
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 1
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 1
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 1
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 2
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 4
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 82
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 56
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 58
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        - unitID: 82
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 2
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 18
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 3
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 5
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 1
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 1
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 1
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 2
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 4
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 82
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 56
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 58
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        - unitID: 82
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 2
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 18
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 3
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 5
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 2
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 5
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 20
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 20
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 82
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 10
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 3
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 18
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 5
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 82
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 23
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 82
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 2
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 5
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 20
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 20
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 82
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 10
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 3
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 18
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 5
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 82
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 23
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 82
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 3
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 3
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 3
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 5
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 5
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 9
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 20
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 18
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 20
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 10
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 3
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 96
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 14
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 3
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 3
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 3
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 5
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 5
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 9
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 20
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 18
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 20
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 10
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 3
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 96
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 14
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 3
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 3
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 3
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 5
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 5
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 9
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 20
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 18
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 20
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 10
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 3
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 96
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 14
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 72
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 69
+          unitPos: {x: 7.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        - unitID: 69
+          unitPos: {x: 12.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        groupIndex: 0
+        offset: 0
+        bossIcon: {fileID: 21300000, guid: 4f1603c92f68a624f8904725f0f881db, type: 2}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 21
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 59
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        - unitID: 60
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        groupIndex: 0
+        offset: 0
+        bossIcon: {fileID: 21300000, guid: 7b6dce57949995c4c90df5ca7499520e, type: 2}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 46
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 57
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        - unitID: 46
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        groupIndex: 0
+        offset: 0
+        bossIcon: {fileID: 21300000, guid: c143691b62d9b8247bd338935a855d46, type: 2}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    eliteLevel:
+      levelState: 0
+      levelType: 0
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 4
+          unitPos: {x: 8, y: -0.08000004, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 5
+          unitPos: {x: 11, y: -0.08000004, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 11
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 17
+          unitPos: {x: 12, y: -0.08000004, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 6
+          unitPos: {x: 7, y: -0.08000004, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 6
+          unitPos: {x: 9.5, y: -0.08000004, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 12
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 23
+          unitPos: {x: 8, y: -0.08000004, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 23
+          unitPos: {x: 11, y: -0.08000004, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 22
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 20
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 20
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 8
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 2
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 2
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 2
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 95
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 15
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 0
+      roomIndex: -1
+    playerPos: {x: 4.85, y: 1.3, z: 0}
+    deathPos: {x: 4.9100003, y: 0.7, z: 0}
+    deathAppearTurnMin: 5
+    deathAppearTurnMax: 7
+    normalMonsterCount: 0
+    eliteMonsterCount: 0
+    shopCount: 0
+    unknowCount: 0
+    eventDataID: 0
+    levelIndex: 0
+    eventDatas:
+    - name: 隐藏房间
+      ID: 3
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 8
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        - affectType: 1
+          dataType: 1110
+          ID: 7
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 疑问
+      ID: 4
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 35
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 黑洞
+      ID: 5
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 5
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 牌堆
+      ID: 6
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 6
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 抉择
+      ID: 7
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 39
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        - affectType: 1
+          dataType: 1110
+          ID: 44
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 河神
+      ID: 8
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 36
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 鲜血圣杯
+      ID: 9
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 11
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 岔路(血池)
+      ID: 10
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 15
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 传送阵(血池)
+      ID: 11
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 48
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 换血
+      ID: 12
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 28
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 1
+      unlockUnitID: 86
+    - name: 祭坛(血池)
+      ID: 37
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 68
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 神秘人1
+      ID: 38
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 71
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 乞丐
+      ID: 40
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 70
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 投资商人
+      ID: 50
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 77
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    sceneStartEvent: 50
+    resultEvents:
+    eliteGroupIndexs:
+  - name: SceneName0
+    sceneName: DiningRoom
+    ID: 2
+    levels:
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 42
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 35
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 12
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 40
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 8
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 15
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        - unitID: 15
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        groupIndex: 2
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 97
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 12
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 12
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 99
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 42
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 35
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 12
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 40
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 8
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 15
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        - unitID: 15
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        groupIndex: 2
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 97
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 12
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 12
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 99
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 8
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 15
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        - unitID: 15
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        groupIndex: 2
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 11
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 12
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 9
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 35
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 45
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 52
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 45
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 40
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 40
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 99
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 9
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 8
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 15
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        - unitID: 15
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        groupIndex: 2
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 11
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 12
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 9
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 35
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 45
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 52
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 45
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 40
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 40
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 99
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 9
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 42
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 45
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 35
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 9
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 11
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 12
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 45
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 45
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 12
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 12
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 52
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 97
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 12
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 52
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 99
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 42
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 45
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 35
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 9
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 11
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 12
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 45
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 45
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 12
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 12
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 52
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 97
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 12
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 52
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 99
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 12
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 12
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 45
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 31
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 34
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 52
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 40
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 8
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 11
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 9
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 97
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 9
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 12
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 99
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 99
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 12
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 12
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 45
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 31
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 34
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 52
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 40
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 8
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 11
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 9
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 97
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 9
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 12
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 99
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 99
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 52
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 40
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 9
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 8
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 52
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 41
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 41
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 9
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 31
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 34
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 45
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 41
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 45
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 10
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 97
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 97
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 12
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 52
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 40
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 9
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 8
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 52
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 41
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 41
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 9
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 31
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 34
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 45
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 41
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 45
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 10
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 97
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 97
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 12
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 52
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 40
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 9
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 8
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 52
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 41
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 41
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 9
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 31
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 34
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 45
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 41
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 45
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 10
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 97
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 97
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 12
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 73
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 0
+        offset: 0
+        bossIcon: {fileID: 21300000, guid: 9bb780fa2676c544985f59a91b67dad3, type: 2}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 68
+          unitPos: {x: 9, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 16
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        - unitID: 16
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        groupIndex: 0
+        offset: 0
+        bossIcon: {fileID: 21300000, guid: 9406fc063f541454d8745228efac1084, type: 2}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 37
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 38
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        - unitID: 39
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        groupIndex: 0
+        offset: 0
+        bossIcon: {fileID: 21300000, guid: 3dfd1ee8adcd09146a6aac0c574b14fd, type: 2}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    eliteLevel:
+      levelState: 0
+      levelType: 0
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 14
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 70
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        - unitID: 70
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        groupIndex: 11
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 41
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 12
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 12
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 11
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 11
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 52
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 35
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 42
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 9
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 92
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 93
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 14
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 0
+      roomIndex: -1
+    playerPos: {x: 4.85, y: 1.3, z: 0}
+    deathPos: {x: 4.9100003, y: 0.7, z: 0}
+    deathAppearTurnMin: 4
+    deathAppearTurnMax: 6
+    normalMonsterCount: 0
+    eliteMonsterCount: 0
+    shopCount: 0
+    unknowCount: 0
+    eventDataID: 0
+    levelIndex: 0
+    eventDatas:
+    - name: 救命
+      ID: 13
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 3
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 金库
+      ID: 14
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 23
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 陷阱
+      ID: 15
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 22
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 诅咒
+      ID: 16
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 52
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        - affectType: 1
+          dataType: 1110
+          ID: 53
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        - affectType: 1
+          dataType: 1110
+          ID: 54
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        - affectType: 1
+          dataType: 1110
+          ID: 55
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        - affectType: 1
+          dataType: 1110
+          ID: 61
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 奇迹
+      ID: 17
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 16
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 美梦
+      ID: 18
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 20
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: '丘比特 '
+      ID: 19
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 34
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: '睡美人 '
+      ID: 20
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 17
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: '房间里的大象 '
+      ID: 21
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 51
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 贪婪(餐厅)
+      ID: 22
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 18
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        - affectType: 1
+          dataType: 1110
+          ID: 19
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        - affectType: 1
+          dataType: 1110
+          ID: 18
+          valueType: 100
+          value: 2
+          strValue:
+          multiple: 1
+        - affectType: 1
+          dataType: 1110
+          ID: 19
+          valueType: 100
+          value: 2
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 岔路(餐厅)
+      ID: 23
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 21
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 传送阵(餐厅)
+      ID: 24
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 49
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 封印
+      ID: 25
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 27
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 1
+      unlockUnitID: 78
+    - name: 神秘人2
+      ID: 42
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 72
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 许愿池
+      ID: 43
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 69
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 祭坛(餐厅)
+      ID: 44
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 65
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 科学家
+      ID: 49
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 80
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 1
+      unlockUnitID: 89
+    sceneStartEvent: 50
+    resultEvents:
+    eliteGroupIndexs:
+  - name: SceneName2
+    sceneName: SnakeMarsh
+    ID: 3
+    levels:
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 43
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 43
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 2
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 29
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 29
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 25
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 27
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 81
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 11
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 26
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 98
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 43
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 43
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 2
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 29
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 29
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 25
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 27
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 81
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 11
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 26
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 98
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 53
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 48
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 28
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 28
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 29
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 27
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 43
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 83
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 10
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 26
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 27
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 53
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 48
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 28
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 28
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 29
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 27
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 43
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 83
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 10
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 26
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 27
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 71
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 43
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 26
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 10
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 53
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 48
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 29
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 29
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 83
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 81
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 83
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 11
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 98
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 27
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 71
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 43
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 26
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 10
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 53
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 48
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 4
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 29
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 29
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 83
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 81
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 83
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 11
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 98
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 27
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 28
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 28
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 71
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 26
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 26
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 29
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 29
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 98
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 43
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 28
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 28
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 71
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 26
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 26
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 29
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 29
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 98
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 43
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 13
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 81
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 28
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 25
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 29
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 25
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 26
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 83
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 71
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 27
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 81
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 28
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 25
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 29
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 25
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 26
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 83
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 71
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 27
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 81
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 28
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 25
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 29
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 25
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 1
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 26
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 83
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 7
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 71
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 27
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    - levelState: 0
+      levelType: 6
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 24
+          unitPos: {x: 10, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 0
+        offset: 0
+        bossIcon: {fileID: 21300000, guid: 4807a5178aaef294780261c983554099, type: 2}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 63
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 63
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        groupIndex: 0
+        offset: 0
+        bossIcon: {fileID: 21300000, guid: af1d97511f243574dbda687b3fc62616, type: 2}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 61
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 0
+        offset: 0
+        bossIcon: {fileID: 21300000, guid: 0812ba620358b9f4f9fb38c075eae039, type: 2}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 6
+      roomIndex: -1
+    eliteLevel:
+      levelState: 0
+      levelType: 0
+      rooms:
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 30
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 67
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        - unitID: 67
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 1
+          curUnit: {fileID: 0}
+        groupIndex: 8
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 51
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 49
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 49
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 9
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 81
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 29
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 29
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 3
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 71
+          unitPos: {x: 8, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 83
+          unitPos: {x: 11, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 6
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 28
+          unitPos: {x: 7, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 28
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 9
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        - unitID: 83
+          unitPos: {x: 12, y: 0, z: 0}
+          speed: 8
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 5
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - name:
+        ID: 0
+        unitDatas:
+        - unitID: 94
+          unitPos: {x: 9.5, y: 0, z: 0}
+          speed: 10
+          overrideHP: -1
+          isForSummonUnit: 0
+          curUnit: {fileID: 0}
+        groupIndex: 12
+        offset: 0
+        bossIcon: {fileID: 0}
+        status:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      unknowType: 0
+      roomIndex: -1
+    playerPos: {x: 4.85, y: 1.3, z: 0}
+    deathPos: {x: 4.9100003, y: 0.7, z: 0}
+    deathAppearTurnMin: 4
+    deathAppearTurnMax: 6
+    normalMonsterCount: 0
+    eliteMonsterCount: 0
+    shopCount: 0
+    unknowCount: 0
+    eventDataID: 0
+    levelIndex: 0
+    eventDatas:
+    - name: 绝望
+      ID: 26
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 56
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 魔镜
+      ID: 27
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 33
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 古怪植物
+      ID: 28
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 29
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 启示
+      ID: 29
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 26
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 伪装
+      ID: 30
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 41
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 瓶中精灵
+      ID: 31
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 43
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 石中剑
+      ID: 32
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 25
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 贪婪(蛇沼)
+      ID: 33
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 30
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        - affectType: 1
+          dataType: 1110
+          ID: 31
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        - affectType: 1
+          dataType: 1110
+          ID: 30
+          valueType: 100
+          value: 2
+          strValue:
+          multiple: 1
+        - affectType: 1
+          dataType: 1110
+          ID: 31
+          valueType: 100
+          value: 2
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 岔路(蛇沼)
+      ID: 34
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 32
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 传送阵(蛇沼)
+      ID: 35
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 50
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 时光之门
+      ID: 45
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 67
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 盗贼
+      ID: 46
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 76
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 祭坛(蛇沼)
+      ID: 48
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 66
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    - name: 遗忘之泉
+      ID: 51
+      status:
+        list:
+        - affectType: 1
+          dataType: 1110
+          ID: 64
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+        effectiveType: 0
+        randomCount: 0
+        removeOthers: 0
+        unit: {fileID: 0}
+      isFinish: 0
+      isUnlockUnit: 0
+      unlockUnitID: -1
+    sceneStartEvent: 50
+    resultEvents:
+    eliteGroupIndexs:
+  specialRooms:
+  - name: 伪装怪
+    ID: 1
+    unitDatas:
+    - unitID: 55
+      unitPos: {x: 8, y: 0.02999997, z: 0}
+      speed: 10
+      overrideHP: -1
+      isForSummonUnit: 0
+      curUnit: {fileID: 0}
+    groupIndex: 0
+    offset: 19.2
+    bossIcon: {fileID: 0}
+    status:
+      list:
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - name: 宝箱怪
+    ID: 2
+    unitDatas:
+    - unitID: 30
+      unitPos: {x: 9.5, y: 0, z: 0}
+      speed: 9
+      overrideHP: -1
+      isForSummonUnit: 0
+      curUnit: {fileID: 0}
+    - unitID: 67
+      unitPos: {x: 7, y: 0, z: 0}
+      speed: 10
+      overrideHP: -1
+      isForSummonUnit: 1
+      curUnit: {fileID: 0}
+    - unitID: 66
+      unitPos: {x: 12, y: 0, z: 0}
+      speed: 8
+      overrideHP: -1
+      isForSummonUnit: 1
+      curUnit: {fileID: 0}
+    groupIndex: 0
+    offset: 0
+    bossIcon: {fileID: 0}
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 19
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 31
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 17
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 13
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 173
+        valueType: 100
+        value: 300
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - name: 金库怪
+    ID: 3
+    unitDatas:
+    - unitID: 31
+      unitPos: {x: 8, y: 0, z: 0}
+      speed: 10
+      overrideHP: -1
+      isForSummonUnit: 0
+      curUnit: {fileID: 0}
+    - unitID: 34
+      unitPos: {x: 11, y: 0, z: 0}
+      speed: 9
+      overrideHP: -1
+      isForSummonUnit: 0
+      curUnit: {fileID: 0}
+    groupIndex: 0
+    offset: 19.2
+    bossIcon: {fileID: 0}
+    status:
+      list:
+      - affectType: 1
+        dataType: 1020
+        ID: 173
+        valueType: 100
+        value: 200
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  eventDatas:
+  - name: 宝箱
+    ID: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 4
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 4
+        valueType: 100
+        value: 2
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isFinish: 0
+    isUnlockUnit: 0
+    unlockUnitID: -1
+  - name: 恶魔交易
+    ID: 2
+    status:
+      list:
+      - affectType: 1
+        dataType: 1090
+        ID: 7
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isFinish: 0
+    isUnlockUnit: 0
+    unlockUnitID: -1
+  - name: 三圣器
+    ID: 52
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 75
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isFinish: 0
+    isUnlockUnit: 0
+    unlockUnitID: -1
+  testEvent:
+    name: 传送阵(血池)
+    ID: 11
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 48
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isFinish: 0
+    isUnlockUnit: 0
+    unlockUnitID: -1
+  deathHP: 666
+  normalMonsterMinCount: 5
+  normalMonsterMaxCount: 6
+  eliteMonsterMinCount: 3
+  eliteMonsterMaxCount: 4
+  shopMinCount: 1
+  shopMaxCount: 2
+  unknowMinCount: 3
+  unknowMaxCount: 4
+  allEventMinCount: 4
+  allEventMaxCount: 6
+  useTest: 0
+  monsterPercent: 0
+  lastBossIndex: 0
+  testBossIndex: 0
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1423838299879304}
+  m_IsPrefabParent: 1

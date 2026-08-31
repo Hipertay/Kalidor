@@ -1,0 +1,145 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1846348316265315
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4564022643165888}
+  - component: {fileID: 114695989325415483}
+  m_Layer: 0
+  m_Name: LanguageDB
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4564022643165888
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1846348316265315}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114695989325415483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1846348316265315}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccda823447a11681664201a4e5a31695, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  curLanguageKey: german
+  language:
+  - key: en
+    name: English
+    steamUIName: english
+    iosLanguageName: English
+    font: {fileID: 12800000, guid: 348494fd85fdff24cb4b3846acbde0bd, type: 3}
+    cardFont: {fileID: 12800000, guid: 348494fd85fdff24cb4b3846acbde0bd, type: 3}
+    cardNameFontSize: 20
+    cardDescFontSize: 18
+    cardLineSpacing: 1
+  - key: zh-CN
+    name: 简体中文
+    steamUIName: schinese
+    iosLanguageName: ChineseSimplified
+    font: {fileID: 12800000, guid: 8777d14b6c9bf44449793dac7894d3c0, type: 3}
+    cardFont: {fileID: 12800000, guid: 8777d14b6c9bf44449793dac7894d3c0, type: 3}
+    cardNameFontSize: 22
+    cardDescFontSize: 20
+    cardLineSpacing: 1.2
+  - key: Japanese
+    name: 日本語
+    steamUIName: japanese
+    iosLanguageName: Japanese
+    font: {fileID: 12800000, guid: 8890c60fddf23534bb9236617a7bf3fc, type: 3}
+    cardFont: {fileID: 12800000, guid: 8890c60fddf23534bb9236617a7bf3fc, type: 3}
+    cardNameFontSize: 22
+    cardDescFontSize: 20
+    cardLineSpacing: 1.2
+  - key: polish
+    name: polski
+    steamUIName: polish
+    iosLanguageName: Polish
+    font: {fileID: 12800000, guid: 348494fd85fdff24cb4b3846acbde0bd, type: 3}
+    cardFont: {fileID: 12800000, guid: 348494fd85fdff24cb4b3846acbde0bd, type: 3}
+    cardNameFontSize: 20
+    cardDescFontSize: 18
+    cardLineSpacing: 1
+  - key: Russian
+    name: Русский
+    steamUIName: russian
+    iosLanguageName: Russian
+    font: {fileID: 12800000, guid: 348494fd85fdff24cb4b3846acbde0bd, type: 3}
+    cardFont: {fileID: 12800000, guid: 348494fd85fdff24cb4b3846acbde0bd, type: 3}
+    cardNameFontSize: 20
+    cardDescFontSize: 18
+    cardLineSpacing: 1
+  - key: portuguese-brazil
+    name: Português-Brasil
+    steamUIName: brazilian
+    iosLanguageName: Portuguese
+    font: {fileID: 12800000, guid: 348494fd85fdff24cb4b3846acbde0bd, type: 3}
+    cardFont: {fileID: 12800000, guid: 348494fd85fdff24cb4b3846acbde0bd, type: 3}
+    cardNameFontSize: 20
+    cardDescFontSize: 18
+    cardLineSpacing: 1
+  - key: korean
+    name: 한국어
+    steamUIName: koreana
+    iosLanguageName: Korean
+    font: {fileID: 12800000, guid: 65de77c5df6360744bedcd6e634d064f, type: 3}
+    cardFont: {fileID: 12800000, guid: 65de77c5df6360744bedcd6e634d064f, type: 3}
+    cardNameFontSize: 22
+    cardDescFontSize: 20
+    cardLineSpacing: 1.1
+  - key: french
+    name: français
+    steamUIName: french
+    iosLanguageName: French
+    font: {fileID: 12800000, guid: 348494fd85fdff24cb4b3846acbde0bd, type: 3}
+    cardFont: {fileID: 12800000, guid: 348494fd85fdff24cb4b3846acbde0bd, type: 3}
+    cardNameFontSize: 20
+    cardDescFontSize: 18
+    cardLineSpacing: 1
+  - key: tchinese
+    name: 繁體中文
+    steamUIName: tchinese
+    iosLanguageName: ChineseTraditional
+    font: {fileID: 12800000, guid: 8777d14b6c9bf44449793dac7894d3c0, type: 3}
+    cardFont: {fileID: 12800000, guid: 8777d14b6c9bf44449793dac7894d3c0, type: 3}
+    cardNameFontSize: 22
+    cardDescFontSize: 20
+    cardLineSpacing: 1
+  - key: german
+    name: Deutsch
+    steamUIName: german1
+    iosLanguageName: German
+    font: {fileID: 12800000, guid: 348494fd85fdff24cb4b3846acbde0bd, type: 3}
+    cardFont: {fileID: 12800000, guid: 348494fd85fdff24cb4b3846acbde0bd, type: 3}
+    cardNameFontSize: 22
+    cardDescFontSize: 20
+    cardLineSpacing: 1
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1846348316265315}
+  m_IsPrefabParent: 1

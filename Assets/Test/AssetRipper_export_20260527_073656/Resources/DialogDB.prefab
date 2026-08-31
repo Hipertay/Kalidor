@@ -1,0 +1,7490 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1484171252495778
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4283296405223847}
+  - component: {fileID: 114489961044315778}
+  m_Layer: 0
+  m_Name: DialogDB
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4283296405223847
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1484171252495778}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114489961044315778
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1484171252495778}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0dca87db5e64cf104cab8402cb1e875, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  dialogs:
+  - ID: 1
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog72
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog73
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog74
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 96
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 97
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 1
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog75
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 1
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 2
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog76
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog77
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 2
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 36
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 116
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog476
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog477
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 116
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 173
+        valueType: 100
+        value: 100
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 3
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog79
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog80
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog81
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 46
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 35
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog82
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 52
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 3
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 4
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog83
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog85
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 4
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 173
+        valueType: 100
+        value: 200
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 5
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog84
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog87
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1090
+        ID: 36
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 5
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 23
+        valueType: 100
+        value: 5
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 7
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog90
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog91
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog347
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 2
+            valueType: 100
+            value: 5
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog348
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 73
+            valueType: 100
+            value: -0.5
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 7
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 8
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog92
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog93
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog349
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 113
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog350
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 114
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 8
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1100
+        ID: 18
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 113
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog351
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog353
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1020
+        ID: 162
+        valueType: 100
+        value: 2
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 163
+        valueType: 100
+        value: 2
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 164
+        valueType: 100
+        value: 2
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 113
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 114
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog352
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog354
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1020
+        ID: 211
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 114
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 9
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog94
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog95
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog343
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 72
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 75
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 1
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog344
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 37
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 9
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 10
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog96
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog97
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 10
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 37
+        valueType: 100
+        value: 2
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 75
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog341
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog342
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 75
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 11
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog98
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog99
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog100
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 12
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 11
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog101
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 11
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 13
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 12
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog102
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog103
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 12
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 200
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1150
+        ID: 78
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 13
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog105
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog106
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 13
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 10
+        valueType: 100
+        value: 5
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 14
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog107
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog108
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 14
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 42
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 1
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 15
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog111
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog115
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 1
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog117
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 18
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog118
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 19
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 15
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1100
+        ID: 15
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 16
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog113
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog114
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 1
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog119
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 18
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog120
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 19
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 16
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1100
+        ID: 15
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 17
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog116
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog121
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 1
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog122
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 18
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog123
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 19
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 17
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1100
+        ID: 15
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 18
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog124
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog127
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 18
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 205
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 19
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog125
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog128
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 19
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 20
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog126
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog129
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog131
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 21
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog132
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 21
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 20
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 21
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog130
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog133
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 21
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 4
+        valueType: 100
+        value: 10
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 22
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog134
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog136
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog137
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 22
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 14
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 39
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog138
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 23
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 22
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 23
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog135
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog139
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 23
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 24
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog140
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog141
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog142
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 67
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog143
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 24
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 67
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog297
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog298
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog299
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 49
+            valueType: 100
+            value: 5
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 25
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog302
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 100
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -100
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 25
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 67
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 25
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog144
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog145
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 25
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 37
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 26
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog146
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog147
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog148
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 3
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog149
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 27
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 78
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 1
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 26
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 27
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog150
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog153
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 27
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 3
+        valueType: 100
+        value: 6
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 78
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog355
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog356
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 78
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 28
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog151
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog152
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog155
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 18
+            valueType: 100
+            value: 2
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog156
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 29
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 44
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 44
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 44
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 1
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 28
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 29
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog154
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog158
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 29
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 22
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 30
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog157
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog160
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 30
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 81
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 31
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog159
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog161
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog345
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 37
+            valueType: 100
+            value: 2
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog346
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 58
+            valueType: 100
+            value: 10
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 31
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 32
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog162
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog163
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog164
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 33
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog165
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 34
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 32
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 33
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog166
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog168
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 33
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 48
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 34
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog167
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog169
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 34
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 35
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog170
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog171
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog172
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 25
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 35
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog174
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: 50
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1100
+            ID: 6
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 35
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 36
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog175
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog181
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog182
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 26
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 35
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog183
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: 100
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 11
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1100
+            ID: 7
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 36
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 37
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog176
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog184
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog185
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 27
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 35
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog186
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: 150
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 12
+            valueType: 100
+            value: 4
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1100
+            ID: 8
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 37
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 38
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog177
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog187
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog292
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1110
+            ID: 59
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 35
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog293
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: 200
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 13
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1100
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 38
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 41
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog180
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog196
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 41
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 42
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog197
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog198
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog199
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 44
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1100
+            ID: 14
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog200
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 46
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 42
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 44
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog205
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog206
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 44
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 206
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 46
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog208
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog210
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 46
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 47
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog211
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog212
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog213
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 48
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog214
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 47
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 48
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog215
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog216
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 48
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 208
+        valueType: 100
+        value: 6
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 37
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 49
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog217
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog218
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog219
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 19
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 54
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 1
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog221
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 49
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 50
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog222
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog223
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog224
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 100
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 50
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1020
+            ID: 207
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -100
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog225
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 50
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 51
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog226
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog227
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog228
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 150
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1020
+            ID: 149
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog229
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 69
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 51
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 69
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog308
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog310
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1020
+        ID: 148
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 69
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 52
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog232
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog233
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog234
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 52
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 2
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: 200
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog235
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 52
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 53
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog236
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog237
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog238
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 45
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 21
+            valueType: 100
+            value: 5
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 20
+            valueType: 100
+            value: 5
+            strValue:
+            multiple: 1
+          effectiveType: 1
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog239
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 53
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 54
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog240
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog241
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog242
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 29
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog243
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 54
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 55
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog244
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog248
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog249
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 29
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog250
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 55
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 56
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog245
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog251
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog252
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 29
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog253
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 56
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 57
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog246
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog254
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog255
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 29
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog256
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 57
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 58
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog247
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog257
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog258
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 29
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog259
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 58
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 59
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog260
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog262
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 59
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 51
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 60
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog261
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog264
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog265
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 43
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 14
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 1
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog266
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 14
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 43
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 1
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 60
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 61
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog263
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog268
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog269
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 61
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 15
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 68
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog270
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 61
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 68
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog304
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog305
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 68
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1150
+        ID: 86
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 62
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog267
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog271
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 62
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 63
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog274
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog275
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog276
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -50
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 28
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1100
+            ID: 3
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog277
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 63
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 64
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog278
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog279
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog280
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 28
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1100
+            ID: 3
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog281
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 64
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 65
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog283
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog284
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog294
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1110
+            ID: 60
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 35
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog295
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 65
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 66
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog290
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog291
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 66
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 18
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 19
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 30
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 31
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 70
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog311
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog312
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 70
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 56
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 71
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog313
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog317
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 71
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 72
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog314
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog318
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 1
+      randomCount: 3
+      choices:
+      - str: Dialog324
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: 100
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog325
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 59
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog326
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 58
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog327
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 13
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog328
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 15
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 72
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 73
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog315
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog319
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 1
+      randomCount: 3
+      choices:
+      - str: Dialog329
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: 150
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog330
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 37
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog331
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 60
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog332
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 58
+            valueType: 100
+            value: 6
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog333
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 13
+            valueType: 100
+            value: 2
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog334
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 61
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 73
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 74
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog316
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog320
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 1
+      randomCount: 3
+      choices:
+      - str: Dialog335
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: 200
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog336
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 37
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog337
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 62
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog338
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 63
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog339
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 64
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog340
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 65
+            valueType: 100
+            value: 10
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 74
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 79
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog357
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog358
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog359
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 0
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 184
+              valueType: 100
+              value: 1
+              strValue:
+              multiple: 1
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 200
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 184
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -200
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 79
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog360
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 0
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 185
+              valueType: 100
+              value: 1
+              strValue:
+              multiple: 1
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 200
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 185
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -200
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 79
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog361
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 0
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 186
+              valueType: 100
+              value: 1
+              strValue:
+              multiple: 1
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 200
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 186
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -200
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 79
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog475
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 79
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 80
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog362
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog363
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog364
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 75
+            valueType: 100
+            value: 6
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog365
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 76
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog366
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 80
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1100
+        ID: 22
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 81
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog367
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog368
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog370
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 82
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog371
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 83
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog372
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 84
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 81
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 82
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog369
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog373
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 82
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 78
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 83
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog374
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog375
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 83
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 77
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 84
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog376
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog377
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 84
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 85
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog378
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog379
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog380
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 100
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 81
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -100
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog381
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 100
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 83
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -100
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog386
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 85
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 86
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog382
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog384
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 86
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 173
+        valueType: 100
+        value: 200
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 87
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog383
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog385
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 87
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 115
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog473
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog474
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 115
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 173
+        valueType: 100
+        value: 1000
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 88
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog387
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog388
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog389
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 5
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -5
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 89
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog390
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 93
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1100
+            ID: 23
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 88
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 89
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog391
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog392
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog393
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 10
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -10
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 90
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog394
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 98
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1100
+            ID: 23
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 89
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 90
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog395
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog396
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog397
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 15
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -15
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 91
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog398
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 99
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1100
+            ID: 23
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 90
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 91
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog399
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog400
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog401
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 20
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -20
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 92
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog402
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 100
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1100
+            ID: 23
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 91
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 92
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog403
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog404
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog405
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 25
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -25
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1050
+            ID: 95
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog406
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 101
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1100
+            ID: 23
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 92
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 93
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog407
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog408
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 93
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 1
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 2
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 3
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 4
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 113
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 94
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog409
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog410
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 94
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 95
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog411
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog412
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 95
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 96
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog413
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog414
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog415
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 100
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -100
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 93
+            valueType: 100
+            value: 100
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 95
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1100
+            ID: 24
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog416
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 300
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -300
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 93
+            valueType: 100
+            value: 300
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 95
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1100
+            ID: 24
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog417
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 96
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 97
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog418
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog419
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog420
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 102
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 103
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 1
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog421
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 102
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 104
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 1
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 97
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 98
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog422
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog423
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1090
+        ID: 94
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 98
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 99
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog425
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog426
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 99
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 100
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog427
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog428
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 100
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 101
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog429
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog430
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog431
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 102
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 105
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 1
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog432
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 102
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 106
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 1
+          randomCount: 1
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 101
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 102
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog433
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog434
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 102
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 103
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog435
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog436
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 103
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 104
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog437
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog438
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog439
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 105
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog440
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 106
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog441
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1050
+            ID: 107
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 104
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 105
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog442
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog443
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 105
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 79
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 106
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog444
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog445
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 106
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 80
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 107
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog446
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog447
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices: []
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 107
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 108
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog448
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog449
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog455
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 85
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog456
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 108
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 109
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog450
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog452
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog453
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 86
+            valueType: 100
+            value: 20
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog454
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 212
+            valueType: 100
+            value: 6
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 109
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 110
+    dialogType: 0
+    state: 0
+    filter: 事件
+    title: Dialog451
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog457
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog458
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 50
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 92
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -50
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog459
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 100
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 92
+            valueType: 100
+            value: 2
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -100
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog460
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 200
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 92
+            valueType: 100
+            value: 3
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -200
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog472
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list: []
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 110
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 111
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog461
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog462
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 1
+      isRandomCount: 1
+      randomCount: 2
+      choices:
+      - str: Dialog464
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 88
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 37
+            valueType: 100
+            value: 4
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog465
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 89
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 37
+            valueType: 100
+            value: 4
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog466
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 90
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 37
+            valueType: 100
+            value: 4
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog467
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 91
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 37
+            valueType: 100
+            value: 4
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog478
+        isFixed: 1
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 111
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+  - ID: 112
+    dialogType: 0
+    state: 3
+    filter: 事件
+    title: Dialog468
+    isRandom: 0
+    triggerConditions:
+      list: []
+    contents:
+    - ID: 1
+      triggerConditions:
+        list: []
+      str: Dialog469
+      icon: {fileID: 0}
+      isAutoPlay: 0
+      autoplayDuration: 2
+      isRandomShow: 0
+      isRandomCount: 0
+      randomCount: 0
+      choices:
+      - str: Dialog470
+        isFixed: 0
+        conditions:
+          list:
+          - valueOperation: 3
+            data:
+              affectType: 1
+              dataType: 1020
+              ID: 173
+              valueType: 100
+              value: 200
+              strValue:
+              multiple: 1
+        results:
+          list:
+          - affectType: 1
+            dataType: 1020
+            ID: 173
+            valueType: 100
+            value: -200
+            strValue:
+            multiple: 1
+          - affectType: 1
+            dataType: 1090
+            ID: 107
+            valueType: 100
+            value: 1
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+      - str: Dialog471
+        isFixed: 0
+        conditions:
+          list: []
+        results:
+          list:
+          - affectType: 1
+            dataType: 1090
+            ID: 9
+            valueType: 100
+            value: 0
+            strValue:
+            multiple: 1
+          effectiveType: 0
+          randomCount: 0
+          removeOthers: 0
+          unit: {fileID: 0}
+    results:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 112
+        valueType: 100
+        value: 3
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1484171252495778}
+  m_IsPrefabParent: 1

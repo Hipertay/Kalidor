@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1975279504093907
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4340143491482110}
+  - component: {fileID: 114049961280805149}
+  m_Layer: 0
+  m_Name: ObjectEventDB
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4340143491482110
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1975279504093907}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114049961280805149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1975279504093907}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a378b863493595c6c546db2c3ffaf97e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  objectEvents:
+  - name: 无
+    ID: 1
+    trigger:
+  - name: '隐藏房间开 '
+    ID: 2
+    trigger:
+  - name: 摇摇乐开
+    ID: 3
+    trigger:
+  - name: 摇摇乐关
+    ID: 4
+    trigger:
+  - name: 宝箱开
+    ID: 5
+    trigger:
+  - name: 抉择1
+    ID: 6
+    trigger:
+  - name: 抉择2
+    ID: 7
+    trigger:
+  - name: 抉择3
+    ID: 8
+    trigger:
+  - name: 抉择4
+    ID: 9
+    trigger:
+  - name: 贪婪大开
+    ID: 10
+    trigger:
+  - name: 贪婪小开
+    ID: 11
+    trigger:
+  - name: 隐藏门按钮
+    ID: 12
+    trigger:
+  - name: 隐藏门
+    ID: 13
+    trigger:
+  - name: 睡美人起
+    ID: 14
+    trigger:
+  - name: 老头转身
+    ID: 15
+    trigger:
+  - name: 黑洞关闭
+    ID: 16
+    trigger:
+  - name: 拔出圣剑
+    ID: 17
+    trigger:
+  - name: 眼睛消失
+    ID: 18
+    trigger:
+  - name: 眼睛出现
+    ID: 19
+    trigger:
+  - name: 死神消失
+    ID: 20
+    trigger:
+  - name: 祭坛出现
+    ID: 21
+    trigger:
+  - name: 祭坛消失
+    ID: 22
+    trigger:
+  - name: 乞丐变脸
+    ID: 23
+    trigger:
+  - name: 开始问答
+    ID: 24
+    trigger: on
+  - name: 回答正确
+    ID: 25
+    trigger: yes
+  - name: 回答错误
+    ID: 26
+    trigger: no
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1975279504093907}
+  m_IsPrefabParent: 1

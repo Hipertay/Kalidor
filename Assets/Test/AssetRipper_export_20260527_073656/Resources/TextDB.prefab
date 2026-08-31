@@ -1,0 +1,254 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1279731393536571
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4736205886740115}
+  - component: {fileID: 114560029916157979}
+  m_Layer: 0
+  m_Name: TextDB
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4736205886740115
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1279731393536571}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114560029916157979
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1279731393536571}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2832ae37db271e2aa1cb9ef9006f81c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  attributeTextDatas:
+  - key: '{atk}'
+    attributeType: 2002
+    color: B4AFAA
+    haveColorChange: 0
+    highColor:
+    lowColor:
+    size:
+  - key: '{select}'
+    attributeType: 5100
+    color: B4AFAA
+    haveColorChange: 0
+    highColor:
+    lowColor:
+    size:
+  - key: '{def}'
+    attributeType: 2999
+    color: B4AFAA
+    haveColorChange: 0
+    highColor:
+    lowColor:
+    size:
+  - key: '{energy}'
+    attributeType: 3100
+    color: B4AFAA
+    haveColorChange: 0
+    highColor:
+    lowColor:
+    size:
+  - key: '{buff}'
+    attributeType: 4899
+    color: B4AFAA
+    haveColorChange: 0
+    highColor:
+    lowColor:
+    size:
+  - key: '{atk-2}'
+    attributeType: 2002
+    color: B4AFAA
+    haveColorChange: 0
+    highColor:
+    lowColor:
+    size:
+  - key: '{def-3}'
+    attributeType: 2999
+    color: B4AFAA
+    haveColorChange: 0
+    highColor:
+    lowColor:
+    size:
+  - key: '{CurLibCurseCntDiv4}'
+    attributeType: 5009
+    color: B4AFAA
+    haveColorChange: 0
+    highColor:
+    lowColor:
+    size:
+  - key: '{double}'
+    attributeType: 12100
+    color: B4AFAA
+    haveColorChange: 0
+    highColor:
+    lowColor:
+    size:
+  - key: '{cost}'
+    attributeType: 3101
+    color: B4AFAA
+    haveColorChange: 0
+    highColor:
+    lowColor:
+    size:
+  - key: '{desc}'
+    attributeType: 3120
+    color: B4AFAA
+    haveColorChange: 0
+    highColor:
+    lowColor:
+    size:
+  - key: '{bufftimes}'
+    attributeType: 4890
+    color: B4AFAA
+    haveColorChange: 0
+    highColor:
+    lowColor:
+    size:
+  - key: '{atkprecent}'
+    attributeType: 2002
+    color: B4AFAA
+    haveColorChange: 0
+    highColor:
+    lowColor:
+    size:
+  stateTextDatas:
+  - key: '{tired}'
+    state: KeyName0
+    color: C8C800
+    size:
+    desc: KeyDesc0
+    isShow: 1
+  - key: '{destroy}'
+    state: KeyName1
+    color: C8C800
+    size:
+    desc: KeyDesc1
+    isShow: 1
+  - key: '{loop}'
+    state: KeyName2
+    color: C8C800
+    size:
+    desc: KeyDesc2
+    isShow: 1
+  - key: '{choice}'
+    state: KeyName3
+    color: C8C800
+    size:
+    desc: KeyDesc3
+    isShow: 1
+  - key: '{finish}'
+    state: KeyName4
+    color: C8C800
+    size:
+    desc: KeyDesc4
+    isShow: 1
+  - key: '{Inherent}'
+    state: KeyName5
+    color: C8C800
+    size:
+    desc: KeyDesc5
+    isShow: 1
+  - key: '{colon}'
+    state: KeyName6
+    color: B4AFAA
+    size:
+    desc: KeyDesc6
+    isShow: 0
+  - key: '{talent}'
+    state: KeyName7
+    color: C8C800
+    size:
+    desc: KeyDesc7
+    isShow: 1
+  - key: '{legendary}'
+    state: KeyName8
+    color: C8C800
+    size:
+    desc: KeyDesc8
+    isShow: 1
+  - key: '{imprison}'
+    state: KeyName9
+    color: C8C800
+    size:
+    desc: KeyDesc9
+    isShow: 1
+  - key: '{backfire}'
+    state: KeyName10
+    color: C8C800
+    size:
+    desc: KeyDesc10
+    isShow: 1
+  - key: '{poison}'
+    state: KeyName11
+    color: C8C800
+    size:
+    desc: KeyDesc11
+    isShow: 1
+  - key: '{fatigue}'
+    state: KeyName12
+    color: C8C800
+    size:
+    desc: KeyDesc12
+    isShow: 1
+  - key: '{atkdesc}'
+    state: KeyName13
+    color: C8C800
+    size:
+    desc: KeyDesc13
+    isShow: 1
+  - key: '{defdesc}'
+    state: KeyName14
+    color: C8C800
+    size:
+    desc: KeyDesc14
+    isShow: 1
+  - key: '{Zerstöre}'
+    state: KeyName15
+    color: C8C800
+    size:
+    desc: KeyDesc15
+    isShow: 1
+  - key: '{zerstörst}'
+    state: KeyName16
+    color: C8C800
+    size:
+    desc: KeyDesc16
+    isShow: 1
+  - key: '{zerstört}'
+    state: KeyName17
+    color: C8C800
+    size:
+    desc: KeyDesc17
+    isShow: 1
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1279731393536571}
+  m_IsPrefabParent: 1

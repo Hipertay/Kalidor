@@ -1,0 +1,164 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1198495579039205
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4451319864617095}
+  - component: {fileID: 114916525880759932}
+  m_Layer: 0
+  m_Name: HotkeyDB
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4451319864617095
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1198495579039205}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114916525880759932
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1198495579039205}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d971cd71c22cf4ba82fe29561b272305, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  hotkeys:
+  - name: HotkeyName3
+    ID: 3
+    customKeyCode: 119
+    defaultKeyCode: 119
+    isShow: 1
+  - name: HotkeyName4
+    ID: 4
+    customKeyCode: 115
+    defaultKeyCode: 115
+    isShow: 1
+  - name: HotkeyName5
+    ID: 5
+    customKeyCode: 97
+    defaultKeyCode: 97
+    isShow: 1
+  - name: HotkeyName6
+    ID: 6
+    customKeyCode: 100
+    defaultKeyCode: 100
+    isShow: 1
+  - name: HotkeyName7
+    ID: 7
+    customKeyCode: 106
+    defaultKeyCode: 106
+    isShow: 1
+  - name: HotkeyName8
+    ID: 8
+    customKeyCode: 107
+    defaultKeyCode: 107
+    isShow: 1
+  - name: HotkeyName14
+    ID: 14
+    customKeyCode: 108
+    defaultKeyCode: 108
+    isShow: 1
+  - name: HotkeyName9
+    ID: 9
+    customKeyCode: 102
+    defaultKeyCode: 102
+    isShow: 1
+  - name: HotkeyName10
+    ID: 10
+    customKeyCode: 304
+    defaultKeyCode: 304
+    isShow: 1
+  - name: HotkeyName11
+    ID: 11
+    customKeyCode: 32
+    defaultKeyCode: 32
+    isShow: 1
+  - name: HotkeyName12
+    ID: 12
+    customKeyCode: 113
+    defaultKeyCode: 113
+    isShow: 1
+  - name: HotkeyName24
+    ID: 20
+    customKeyCode: 101
+    defaultKeyCode: 101
+    isShow: 1
+  - name: HotkeyName26
+    ID: 22
+    customKeyCode: 117
+    defaultKeyCode: 117
+    isShow: 1
+  - name: HotkeyName25
+    ID: 21
+    customKeyCode: 105
+    defaultKeyCode: 105
+    isShow: 1
+  - name: HotkeyName16
+    ID: 16
+    customKeyCode: 27
+    defaultKeyCode: 27
+    isShow: 1
+  - name: HotkeyName21
+    ID: 17
+    customKeyCode: 13
+    defaultKeyCode: 13
+    isShow: 0
+  - name: HotkeyName23
+    ID: 19
+    customKeyCode: 8
+    defaultKeyCode: 8
+    isShow: 0
+  - name: HotkeyName22
+    ID: 18
+    customKeyCode: 127
+    defaultKeyCode: 127
+    isShow: 0
+  - name: HotkeyName27
+    ID: 23
+    customKeyCode: 273
+    defaultKeyCode: 119
+    isShow: 0
+  - name: HotkeyName28
+    ID: 24
+    customKeyCode: 274
+    defaultKeyCode: 115
+    isShow: 0
+  - name: HotkeyName29
+    ID: 25
+    customKeyCode: 276
+    defaultKeyCode: 97
+    isShow: 0
+  - name: HotkeyName30
+    ID: 26
+    customKeyCode: 275
+    defaultKeyCode: 100
+    isShow: 0
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1198495579039205}
+  m_IsPrefabParent: 1

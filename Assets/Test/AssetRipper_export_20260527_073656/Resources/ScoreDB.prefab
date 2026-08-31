@@ -1,0 +1,1069 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1593372260411273
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4248930235160453}
+  - component: {fileID: 114799980148799035}
+  m_Layer: 0
+  m_Name: ScoreDB
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4248930235160453
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1593372260411273}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114799980148799035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1593372260411273}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65f8377437434abeab9a58f7e343dfe6, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  scores:
+  - name: ScoreName0
+    ID: 1
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc0
+    steamID:
+    conditions:
+    - achieveType: 8
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 1200
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 3
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 0
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 100
+  - name: ScoreName1
+    ID: 2
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc1
+    steamID:
+    conditions:
+    - achieveType: 8
+      valueOperation: 2
+      unitID: 0
+      value: 0
+      goValue: 1200
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 8
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 2400
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 3
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 0
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 50
+  - name: ScoreName2
+    ID: 3
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc2
+    steamID:
+    conditions:
+    - achieveType: 8
+      valueOperation: 2
+      unitID: 0
+      value: 0
+      goValue: 2400
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 3
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 0
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 20
+  - name: ScoreName3
+    ID: 4
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc3
+    steamID:
+    conditions: []
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 1
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 10
+  - name: ScoreName4
+    ID: 5
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc4
+    steamID:
+    conditions:
+    - achieveType: 37
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 40
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 3
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 0
+    scoreMergeType: 3
+    value: 0
+    scorePoint: 60
+  - name: ScoreName5
+    ID: 6
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc5
+    steamID:
+    conditions:
+    - achieveType: 37
+      valueOperation: 2
+      unitID: 0
+      value: 0
+      goValue: 40
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 37
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 60
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 3
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 0
+    scoreMergeType: 3
+    value: 0
+    scorePoint: 40
+  - name: ScoreName6
+    ID: 7
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc6
+    steamID:
+    conditions:
+    - achieveType: 37
+      valueOperation: 2
+      unitID: 0
+      value: 0
+      goValue: 60
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 37
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 100
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 3
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 0
+    scoreMergeType: 3
+    value: 0
+    scorePoint: 20
+  - name: ScoreName7
+    ID: 8
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc7
+    steamID:
+    conditions:
+    - achieveType: 37
+      valueOperation: 2
+      unitID: 0
+      value: 0
+      goValue: 100
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 3
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 0
+    scoreMergeType: 3
+    value: 0
+    scorePoint: 5
+  - name: ScoreName8
+    ID: 9
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc8
+    steamID:
+    conditions:
+    - achieveType: 39
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 2
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 1
+    value: 0
+    scorePoint: 60
+  - name: ScoreName9
+    ID: 10
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc9
+    steamID:
+    conditions:
+    - achieveType: 39
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 2
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 2
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 1
+    value: 0
+    scorePoint: 80
+  - name: ScoreName10
+    ID: 11
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc10
+    steamID:
+    conditions:
+    - achieveType: 39
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 3
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 2
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 1
+    value: 0
+    scorePoint: 100
+  - name: ScoreName11
+    ID: 12
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc11
+    steamID:
+    conditions:
+    - achieveType: 39
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 1
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 2
+    value: 0
+    scorePoint: 5
+  - name: ScoreName12
+    ID: 13
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc12
+    steamID:
+    conditions:
+    - achieveType: 39
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 2
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 1
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 2
+    value: 0
+    scorePoint: 10
+  - name: ScoreName13
+    ID: 14
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc13
+    steamID:
+    conditions:
+    - achieveType: 39
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 3
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 1
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 2
+    value: 0
+    scorePoint: 15
+  - name: ScoreName14
+    ID: 15
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc14
+    steamID:
+    conditions: []
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 2
+    updateValueType: 2
+    calculateType: 1
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 5
+  - name: ScoreName15
+    ID: 16
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc15
+    steamID:
+    conditions: []
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 3
+    updateValueType: 0
+    calculateType: 2
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 10
+  - name: ScoreName16
+    ID: 17
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc16
+    steamID:
+    conditions:
+    - achieveType: 18
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    - achieveType: 0
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 5
+  - name: ScoreName17
+    ID: 18
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc17
+    steamID:
+    conditions:
+    - achieveType: 19
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    - achieveType: 1
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 10
+  - name: ScoreName18
+    ID: 19
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc18
+    steamID:
+    conditions:
+    - achieveType: 20
+      valueOperation: 1
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    - achieveType: 2
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 2
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 50
+  - name: ScoreName19
+    ID: 20
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc19
+    steamID:
+    conditions: []
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 4
+    updateValueType: 2
+    calculateType: 1
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 5
+  - name: ScoreName20
+    ID: 21
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc20
+    steamID:
+    conditions: []
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 5
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 2
+  - name: ScoreName21
+    ID: 22
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc21
+    steamID:
+    conditions: []
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 6
+    updateValueType: 2
+    calculateType: 1
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 5
+  - name: ScoreName22
+    ID: 23
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc22
+    steamID:
+    conditions: []
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 7
+    updateValueType: 2
+    calculateType: 1
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 2
+  - name: ScoreName23
+    ID: 24
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc23
+    steamID:
+    conditions:
+    - achieveType: 17
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 100
+      updateValueType: 1
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 0
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 10
+  - name: ScoreName24
+    ID: 25
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc24
+    steamID:
+    conditions:
+    - achieveType: 38
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 100
+      updateValueType: 1
+      clearValueType: 0
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 0
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 20
+  - name: ScoreName25
+    ID: 26
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc25
+    steamID:
+    conditions:
+    - achieveType: 28
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 20
+      updateValueType: 0
+      clearValueType: 1
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 0
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 20
+  - name: ScoreName26
+    ID: 27
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc26
+    steamID:
+    conditions:
+    - achieveType: 22
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 100
+      updateValueType: 0
+      clearValueType: 4
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 10
+  - name: ScoreName27
+    ID: 28
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc27
+    steamID:
+    conditions:
+    - achieveType: 23
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 100
+      updateValueType: 0
+      clearValueType: 4
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 20
+  - name: ScoreName28
+    ID: 29
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc28
+    steamID:
+    conditions: []
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 8
+    updateValueType: 2
+    calculateType: 3
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 5
+  - name: ScoreName29
+    ID: 30
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc29
+    steamID:
+    conditions: []
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 9
+    updateValueType: 2
+    calculateType: 3
+    scoreMergeType: 0
+    value: 0
+    scorePoint: 10
+  - name: ScoreName30
+    ID: 31
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc30
+    steamID:
+    conditions:
+    - achieveType: 39
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 5
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 4
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 4
+    value: 0
+    scorePoint: 300
+  - name: ScoreName31
+    ID: 32
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc31
+    steamID:
+    conditions:
+    - achieveType: 39
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 2
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 5
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 4
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 4
+    value: 0
+    scorePoint: 60
+  - name: ScoreName32
+    ID: 33
+    icon: {fileID: 0}
+    lockIcon: {fileID: 0}
+    desc: ScoreDesc32
+    steamID:
+    conditions:
+    - achieveType: 39
+      valueOperation: 4
+      unitID: 0
+      value: 0
+      goValue: 3
+      updateValueType: 2
+      clearValueType: 0
+    - achieveType: 5
+      valueOperation: 3
+      unitID: 0
+      value: 0
+      goValue: 1
+      updateValueType: 0
+      clearValueType: 4
+    result:
+      list: []
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    isAchievement: 0
+    unLock: 0
+    scoreType: 0
+    updateValueType: 0
+    calculateType: 1
+    scoreMergeType: 4
+    value: 0
+    scorePoint: 100
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1593372260411273}
+  m_IsPrefabParent: 1

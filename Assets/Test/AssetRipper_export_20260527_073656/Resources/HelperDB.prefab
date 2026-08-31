@@ -1,0 +1,2009 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1676368399221441
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4681148631764271}
+  - component: {fileID: 114064582358178089}
+  m_Layer: 0
+  m_Name: HelperDB
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4681148631764271
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1676368399221441}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114064582358178089
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1676368399221441}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 037ace87db87e9efa340459761689273, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  effects:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 5
+          valueType: 0
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 37
+        valueType: 0
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 37
+        valueType: 100
+        value: 2
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 1
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 40
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 64
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1100
+        ID: 4
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 38
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1020
+        ID: 173
+        valueType: 100
+        value: 200
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 41
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 37
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 38
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 42
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 15
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 16
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 17
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 1
+      randomCount: 1
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 43
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 4
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 35
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 44
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1100
+        ID: 16
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 7
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 38
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 38
+        valueType: 100
+        value: 2
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 45
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1020
+        ID: 173
+        valueType: 100
+        value: 200
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 30
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 56
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 31
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 57
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 32
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 58
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 33
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 59
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1100
+        ID: 17
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 46
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 57
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 57
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 47
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 47
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 47
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 1
+      randomCount: 1
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 47
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 58
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1130
+        ID: 3
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 48
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1090
+        ID: 16
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 16
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 16
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 16
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 49
+        valueType: 100
+        value: 10
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 49
+        valueType: 100
+        value: 10
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 49
+        valueType: 100
+        value: 10
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 49
+        valueType: 100
+        value: 10
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 49
+        valueType: 100
+        value: 10
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 49
+        valueType: 100
+        value: 10
+        strValue:
+        multiple: 1
+      effectiveType: 1
+      randomCount: 1
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 24
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 44
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 25
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 45
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 45
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 45
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 45
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 59
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 1
+      randomCount: 1
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 26
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 46
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 46
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 46
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 59
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 1
+      randomCount: 1
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 27
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 47
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 47
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 59
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 1
+      randomCount: 1
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 53
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 8
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 54
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1020
+        ID: 174
+        valueType: 100
+        value: 5
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 9
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 55
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 62
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 59
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1090
+        ID: 57
+        valueType: 100
+        value: 63
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 37
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 60
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1090
+        ID: 57
+        valueType: 100
+        value: 63
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 37
+        valueType: 100
+        value: 2
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 64
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1020
+        ID: 34
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1020
+        ID: 62
+        valueType: 100
+        value: 1
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 67
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 71
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 68
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 72
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 69
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 73
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 70
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 74
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 71
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 63
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 35
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 72
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1100
+        ID: 12
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1100
+        ID: 13
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 10
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 74
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 80
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 95
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 97
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 101
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 1
+      randomCount: 1
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 96
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 2
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 35
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1130
+        ID: 1
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 97
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 73
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 35
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 98
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 93
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 93
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 93
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 93
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 94
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 1
+      randomCount: 1
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 99
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 93
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 93
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 93
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 94
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 94
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 1
+      randomCount: 1
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 100
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 93
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 93
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 94
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 94
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 94
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 1
+      randomCount: 1
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 101
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 93
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 94
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 94
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 94
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1050
+        ID: 94
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 1
+      randomCount: 1
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 102
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 98
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1100
+        ID: 25
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 1
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 103
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 99
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1100
+        ID: 26
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 1
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 104
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 100
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1100
+        ID: 26
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 105
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 102
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1100
+        ID: 26
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 106
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1050
+        ID: 103
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1100
+        ID: 26
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 82
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 78
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 84
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 79
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 108
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 81
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 110
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 82
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1110
+        ID: 82
+        valueType: 100
+        value: 2
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 35
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 111
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 78
+        valueType: 100
+        value: 6
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 35
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+  - chance: 100
+    triggerTime:
+      unitType: 0
+      triggerState: 0
+    triggerConditions:
+      list:
+      - valueOperation: 2
+        data:
+          affectType: 1
+          dataType: 1090
+          ID: 112
+          valueType: 100
+          value: 0
+          strValue:
+          multiple: 1
+    status:
+      list:
+      - affectType: 1
+        dataType: 1110
+        ID: 79
+        valueType: 100
+        value: 6
+        strValue:
+        multiple: 1
+      - affectType: 1
+        dataType: 1090
+        ID: 35
+        valueType: 100
+        value: 0
+        strValue:
+        multiple: 1
+      effectiveType: 0
+      randomCount: 0
+      removeOthers: 0
+      unit: {fileID: 0}
+    popup:
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1676368399221441}
+  m_IsPrefabParent: 1

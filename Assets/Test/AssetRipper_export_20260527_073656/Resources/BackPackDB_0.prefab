@@ -1,0 +1,417 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1265893348155021
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4693730997507383}
+  - component: {fileID: 114803933906237794}
+  m_Layer: 0
+  m_Name: BackPackDB
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4693730997507383
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1265893348155021}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114803933906237794
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1265893348155021}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e84d19d718d87ded32849a50d9379179, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  backPacks:
+  - ID: 0
+    name: 初始卡组
+    startCoin: 0
+    itemDatas:
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 3
+      itemID: 63
+      count: 0
+      inherent: 0
+    - cardAbilityType: 3
+      itemID: 63
+      count: 0
+      inherent: 0
+    - cardAbilityType: 3
+      itemID: 63
+      count: 0
+      inherent: 0
+    - cardAbilityType: 5
+      itemID: 173
+      count: 0
+      inherent: 0
+  - ID: 87
+    name: 黑爪
+    startCoin: 0
+    itemDatas:
+    - cardAbilityType: 5
+      itemID: 173
+      count: 0
+      inherent: 0
+    - cardAbilityType: 0
+      itemID: 174
+      count: 0
+      inherent: 0
+    - cardAbilityType: 0
+      itemID: 174
+      count: 0
+      inherent: 0
+    - cardAbilityType: 0
+      itemID: 174
+      count: 0
+      inherent: 0
+    - cardAbilityType: 0
+      itemID: 174
+      count: 0
+      inherent: 0
+    - cardAbilityType: 0
+      itemID: 174
+      count: 0
+      inherent: 0
+    - cardAbilityType: 0
+      itemID: 174
+      count: 0
+      inherent: 0
+  - ID: 97
+    name: 血污
+    startCoin: 0
+    itemDatas:
+    - cardAbilityType: 5
+      itemID: 173
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 3
+      itemID: 63
+      count: 0
+      inherent: 0
+    - cardAbilityType: 3
+      itemID: 63
+      count: 0
+      inherent: 0
+    - cardAbilityType: 3
+      itemID: 63
+      count: 0
+      inherent: 0
+    - cardAbilityType: 3
+      itemID: 63
+      count: 0
+      inherent: 0
+  - ID: 98
+    name: 吸血鬼
+    startCoin: 0
+    itemDatas:
+    - cardAbilityType: 5
+      itemID: 173
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 19
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 19
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 19
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 19
+      count: 0
+      inherent: 0
+    - cardAbilityType: 4
+      itemID: 131
+      count: 0
+      inherent: 0
+  - ID: 100
+    name: 壕猪
+    startCoin: 100
+    itemDatas:
+    - cardAbilityType: 5
+      itemID: 173
+      count: 100
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 1
+      itemID: 5
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 2
+      itemID: 38
+      count: 0
+      inherent: 0
+    - cardAbilityType: 3
+      itemID: 63
+      count: 0
+      inherent: 0
+    - cardAbilityType: 3
+      itemID: 63
+      count: 0
+      inherent: 0
+    - cardAbilityType: 3
+      itemID: 63
+      count: 0
+      inherent: 0
+    - cardAbilityType: 4
+      itemID: 111
+      count: 0
+      inherent: 0
+  transferItemDatas: []
+  selectID: 100
+  isShuffle: 1
+  isLibraryReorder: 1
+  normalCoinMin: 10
+  normalCoinMax: 30
+  eliteCoinMin: 40
+  eliteCoinMax: 60
+  bossCoinMin: 100
+  bossCoinMax: 100
+  passCoin: 20
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1265893348155021}
+  m_IsPrefabParent: 1
